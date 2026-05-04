@@ -1,6 +1,7 @@
 # 포트폴리오 06 — 데이터 · 백업 운영
 
-RPO/RTO와 검증 스크립트 패턴
+RPO/RTO와 검증 스크립트 패턴을 정리합니다.  
+**더미 데이터:** [docs/DUMMY-DATA.md](docs/DUMMY-DATA.md) · 상위 규약 [01 — DUMMY-CANON](https://github.com/yunsunghun/portfolio-01-security-ops/blob/master/docs/DUMMY-CANON.md)
 
 ## 시리즈
 
